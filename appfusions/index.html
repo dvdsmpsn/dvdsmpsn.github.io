@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AppFusions, Inc. — Integration Software & Services (2010–2023)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1020; --bg2:#111835; --card:#151d3d; --line:#26305a; --text:#e8ecff; --mute:#9aa6d6;
+  --a:#6ee7d8; --b:#8b7cff; --c:#ff8fb1; --d:#ffd479;
+  --grad:linear-gradient(120deg,var(--a),var(--b) 55%,var(--c));
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;
+  background-image:radial-gradient(900px 500px at 85% -5%,#2a2470 0%,transparent 60%),radial-gradient(700px 500px at -5% 20%,#0f4a5a 0%,transparent 55%);
+  background-attachment:fixed}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.01em}
+a{color:var(--a)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(11,16,32,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+nav b{font-family:Fraunces,serif;font-size:1.1rem;margin-right:auto;background:var(--grad);-webkit-background-clip:text;color:transparent}
+nav a{color:var(--mute);text-decoration:none;font-size:.88rem}
+nav a:hover{color:var(--text)}
+header.hero{padding:110px 0 70px}
+.eyebrow{color:var(--a);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.04;margin:14px 0 20px}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;color:transparent}
+.hero p{max-width:640px;color:var(--mute);font-size:1.12rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:48px}
+.stat{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:18px;padding:22px}
+.stat .n{font-family:Fraunces,serif;font-size:2.4rem;font-weight:700;background:var(--grad);-webkit-background-clip:text;color:transparent}
+.stat .l{color:var(--mute);font-size:.88rem}
+section{padding:70px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:2.1rem;margin-bottom:8px}
+.sub{color:var(--mute);margin-bottom:34px;max-width:680px}
+.grid{display:grid;gap:18px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.25s}
+.card:hover{transform:translateY(-3px);border-color:var(--b)}
+.card h3{font-size:1.2rem;margin-bottom:6px}
+.card p,.card li{color:var(--mute);font-size:.94rem}
+.card ul{padding-left:18px;margin-top:8px}
+.tag{display:inline-block;font-size:.72rem;padding:3px 10px;border-radius:99px;border:1px solid var(--line);color:var(--a);margin:0 6px 6px 0}
+.founders{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.founder{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 20px 8px 8px}
+.founder i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;color:#0b1020;background:var(--grad)}
+.founder small{display:block;color:var(--mute);font-size:.75rem;line-height:1.1}
+/* timeline */
+.tl{position:relative;margin-top:20px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--a),var(--b),var(--c))}
+.tl-year{font-family:Fraunces,serif;font-size:1.7rem;margin:34px 0 14px -34px;padding-left:34px;color:var(--d)}
+.ev{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.ev::before{content:"";position:absolute;left:-34px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--a)}
+.ev.milestone::before{border-color:var(--c);background:var(--c)}
+.ev .d{font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--a)}
+.ev.milestone .d{color:var(--c)}
+.ev p{font-size:.96rem}
+.legend{display:flex;gap:18px;font-size:.82rem;color:var(--mute);margin-bottom:6px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--a)}
+.legend span.m::before{background:var(--c)}
+/* chapters */
+.chap{display:grid;grid-template-columns:130px 1fr;gap:20px}
+.chap .y{font-family:Fraunces,serif;font-size:1.3rem;color:var(--d)}
+/* bars */
+.bar{display:grid;grid-template-columns:190px 1fr 36px;gap:12px;align-items:center;margin:10px 0;font-size:.92rem}
+.bar .t{height:12px;border-radius:99px;background:var(--bg2);overflow:hidden}
+.bar .t i{display:block;height:100%;border-radius:99px;background:var(--grad)}
+/* controls */
+.controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+input[type=search]{flex:1;min-width:220px;background:var(--card);border:1px solid var(--line);color:var(--text);padding:12px 16px;border-radius:12px;font:inherit}
+input[type=search]:focus{outline:2px solid var(--b)}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--mute);padding:8px 14px;border-radius:99px;cursor:pointer;font:inherit;font-size:.84rem}
+.chip.on{background:var(--grad);color:#0b1020;border-color:transparent;font-weight:600}
+.cust{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.c b{display:block;font-size:.95rem}
+.c span{color:var(--mute);font-size:.82rem}
+.plist{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.9rem;display:flex;justify-content:space-between;gap:10px}
+.p em{font-style:normal;color:var(--b);font-size:.75rem;white-space:nowrap}
+.cat h3{margin:28px 0 12px;display:flex;gap:10px;align-items:baseline}
+.cat h3 small{color:var(--mute);font-family:Inter;font-size:.8rem}
+.pill{display:inline-block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:0 8px 8px 0;font-size:.92rem}
+footer{padding:50px 0;border-top:1px solid var(--line);color:var(--mute);font-size:.84rem}
+@media(max-width:640px){.chap{grid-template-columns:1fr}.bar{grid-template-columns:120px 1fr 30px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>AppFusions</b>
+<a href="#about">About</a><a href="#timeline">Timeline</a><a href="#chapters">Chapters</a><a href="#products">Products</a><a href="#customers">Customers</a><a href="#partners">Partners</a><a href="#services">Services</a><a href="#press">Press &amp; Events</a></div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Integration software &amp; services · 2010 – 2023</div>
+  <h1>Connecting the tools <span>enterprises run on.</span></h1>
+  <p>AppFusions built packaged connectors between enterprise platforms, backed by development services, agile mentoring and managed hosting — from Atlassian add-ons to the AlohaCloud integration platform.</p>
+  <div class="stats">
+    <div class="stat"><div class="n">2010</div><div class="l">Founded, March</div></div>
+    <div class="stat"><div class="n">500+</div><div class="l">Enterprise customers by 2013</div></div>
+    <div class="stat"><div class="n">23</div><div class="l">Countries served by July 2012</div></div>
+    <div class="stat"><div class="n">53</div><div class="l">Distinct products listed</div></div>
+    <div class="stat"><div class="n">93</div><div class="l">Named customers archived</div></div>
+  </div>
+</div></header>
+
+<section id="about"><div class="wrap">
+  <h2>About the company</h2>
+  <p class="sub">AppFusions, Inc. was founded in March 2010 (incorporated April 3, 2010) and operated until 2023, selling integration software and the services around it.</p>
+  <div class="grid g3">
+    <div class="card"><h3>Packaged connectors</h3><p>Ready-made integrations between enterprise platforms such as Atlassian, IBM, Jive, Box, Google and Salesforce.</p></div>
+    <div class="card"><h3>Development services</h3><p>Custom plugin development, system-to-system integration, migrations and upgrades.</p></div>
+    <div class="card"><h3>Mentoring &amp; hosting</h3><p>Agile process mentoring and managed hosting for Atlassian-based teams.</p></div>
+  </div>
+  <div class="founders">
+    <div class="founder"><i>EF</i><div>Ellen Feaheny<small>Co-founder • 2010-2023</small></div></div>
+    <div class="founder"><i>PL</i><div>Patrick Li<small>Co-founder • 2010-2023</small></div></div>
+    <div class="founder"><i>DS</i><div>David Simpson<small>Co-founder • 2010-2020</small></div></div>
+  </div>
+</div></section>
+
+<section id="timeline"><div class="wrap">
+  <h2>Company timeline</h2>
+  <p class="sub">Every dated milestone, launch, award and event from 2010 to 2023.</p>
+  <div class="legend"><span>Event</span><span class="m">Milestone</span></div>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<section id="chapters"><div class="wrap">
+  <h2>Three chapters</h2>
+  <p class="sub">The business evolved from services and add-ons, to cross-platform middleware, to a cloud platform.</p>
+  <div class="grid">
+    <div class="card chap"><div class="y">2010–2013</div><div><h3>Expert services &amp; packaged add-ons</h3><p>Services, canned integration products and mentoring centred on Atlassian JIRA and Confluence. Connectors covered Box, Dropbox, Google, Alfresco, UserVoice and iRise, with single sign-on via Active Directory, Kerberos, SAML and Crowd.</p></div></div>
+    <div class="card chap"><div class="y">2013–2017</div><div><h3>Middleware across platforms</h3><p>Licensing moved to AppFusions' own system and the AppSpokes framework launched. A Cisco deployment of AppSpokes served 125,000 users; AppFusions' part of the IBM–Cisco programme was reportedly about $4.5 million.</p></div></div>
+    <div class="card chap"><div class="y">2017–2023</div><div><h3>AlohaCloud</h3><p>A multi-tenant integration and digital experience platform on IBM Cloud, offered as public cloud, private cloud or on-premises. Deployments stayed small during COVID-era budget freezes, including nonprofit websites.</p></div></div>
+  </div>
+</div></section>
+
+<section id="products"><div class="wrap">
+  <h2>Products</h2>
+  <p class="sub">53 distinct products across eight categories. Most ran in JIRA or Confluence in 2013; a second family ran in IBM Connections by 2017.</p>
+  <div id="bars"></div>
+  <div class="controls" style="margin-top:34px"><input type="search" id="psearch" placeholder="Search products…"></div>
+  <div class="controls" id="pchips"></div>
+  <div id="plist"></div>
+</div></section>
+
+<section id="customers"><div class="wrap">
+  <h2>Customers</h2>
+  <p class="sub">63 customers from the 2013 table (with the work delivered) plus 30 additional names from 2017 — 93 in all. Work types: single sign-on, migrations and upgrades, plugin development, integrations, managed hosting and resales, and mentoring.</p>
+  <div class="controls"><input type="search" id="csearch" placeholder="Search customers or work…"></div>
+  <div class="controls" id="cchips"></div>
+  <div class="cust" id="clist"></div>
+</div></section>
+
+<section id="partners"><div class="wrap">
+  <h2>Partner platforms</h2>
+  <p class="sub">The ecosystem AppFusions integrated with grew from 10 vendors in 2013 to 16 in 2016.</p>
+  <h3 style="margin-bottom:12px">June 2013 · 10 vendors</h3>
+  <div id="p13"></div>
+  <h3 style="margin:24px 0 12px">August 2016 · 16 vendors</h3>
+  <div id="p16"></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2>Services</h2>
+  <div class="grid g3">
+    <div class="card"><h3>2012 offering</h3><ul>
+      <li>Custom development</li><li>Centralised user management &amp; SSO</li><li>System &amp; network operations</li><li>System migrations</li><li>SSO support</li><li>System-to-system integrations</li><li>Process mentoring</li></ul></div>
+    <div class="card"><h3>2017 additions</h3><ul>
+      <li>Cloud-to-cloud and cloud-to-on-premises integration</li><li>IBM Big Data analytics automation</li><li>Engagement analytics</li><li>100+ language translation through Lingotek</li></ul></div>
+  </div>
+</div></section>
+
+<section id="press"><div class="wrap">
+  <h2>Press &amp; events</h2>
+  <div class="grid g3">
+    <div class="card"><h3>In the press</h3><p>24 items from 2010–2013 on the "In the Press" page, with 13 third-party pages still online — including W3C, CMSWire, CIO Applications and Microsoft's Tech Community blog.</p></div>
+    <div class="card"><h3>Events</h3><p>18 events from 2010–2021, including Enterprise Search Summit, JiveWorld11, IBM Connect and ConnectED, E2 Conference, Engage 2018, CMSWire DX Summit, IBM Think 2019 and Gartner Digital Workplace Summit 2019.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">An archive-style summary of the AppFusions, Inc. company story (2010–2023). Data compiled from the archived AppFusions pages. See also <a href="https://ellenfeaheny.com/appfusions/" target="_blank">ellenfeaheny.com/appfusions</a>.</div></footer>
+
+<script>
+const timeline=[
+ ["2010","Mar 2010","AppFusions founded by its co-founders.",1],
+ ["2010","Apr 3, 2010","AppFusions, Inc. incorporated.",1],
+ ["2010","Nov 2010","AppFusions presents at Enterprise Search Summit."],
+ ["2011","Jul 2011","<i>JIRA 4 Essentials</i> by co-founder Patrick Li is published."],
+ ["2011","Oct 2011","JIRA in Jive launches at JiveWorld11."],
+ ["2012","Jan 2012","IBM Connections and Sametime integrated with JIRA and Confluence."],
+ ["2012","Feb 2012","Eight integrations released for JIRA 5."],
+ ["2012","Jun 2012","Named a 2012 Hot Vendor by Aragon Research.",1],
+ ["2012","Jul 2012","Customers in 23 countries.",1],
+ ["2013","Jan 2013","Partner demo in the IBM Connect opening keynote — one of five chosen from 27 entries."],
+ ["2013","2013","More than 500 enterprise customers.",1],
+ ["2013","May 2013","Licensing moves off the Atlassian Marketplace."],
+ ["2013","Jun 2013","Hosts a W3C and OpenSocial social business standards workshop."],
+ ["2015","Jan 2015","Silver Sponsor at IBM ConnectED."],
+ ["2015","2015","AppSpokes integration framework launched.",1],
+ ["2016","Aug 2016","Partner page lists 16 platform vendors, IBM first."],
+ ["2017","Feb 2017","Silver Sponsor at IBM Connect."],
+ ["2017","Nov 2017","Full AlohaCloud platform development begins.",1],
+ ["2018","May 2018","Engage workshop with Dion Hinchcliffe."],
+ ["2018","Aug 2018","CMSWire DX Leaders interview."],
+ ["2019","Feb 2019","Booth at IBM Think, San Francisco."],
+ ["2019","Sep 2019","Booth at Gartner Digital Workplace Summit, London."],
+ ["2019","Nov 2019","Named to CIOReview's Top 20 Smart City list and CIO Applications' Top 25 Digital Experience list.",1],
+ ["2020","Jan 2020","One of five finalists in Women in Cloud's #CloudInnovateHER pitch challenge; fundraising begins."],
+ ["2020","Jul 2020","Added to Microsoft's Azure AD app gallery with single sign-on support.",1],
+ ["2020","Aug 2020","Featured in Microsoft's National Nonprofit Day marketplace content."],
+ ["2021","2021","Appears at a Women in Cloud Microsoft Cloud Accelerator kickoff and an Ideagen Global Summit panel."],
+ ["2023","Feb 2023","Last AlohaCloud deployments.",1]
+];
+let last="",h="";
+timeline.forEach(e=>{ if(e[0]!==last){h+=`<div class="tl-year">${e[0]}</div>`;last=e[0]}
+ h+=`<div class="ev${e[3]?' milestone':''}"><div class="d">${e[1]}</div><p>${e[2]}</p></div>`});
+document.getElementById("tl").innerHTML=h;
+
+const products={
+"Files and content":[["Box in Confluence","Confluence"],["Box in JIRA","JIRA"],["Box in IBM Connections","IBM Connections"],["Dropbox in Confluence","Confluence"],["Dropbox in JIRA","JIRA"],["Dropbox in IBM Connections","IBM Connections"],["Google Drive in Confluence","Confluence"],["Google Drive in JIRA","JIRA"],["Google Drive in IBM Connections","IBM Connections"],["Alfresco in Confluence","Confluence"],["Alfresco in JIRA","JIRA"],["OneDrive for Business in IBM Connections","IBM Connections"],["SharePoint Online in IBM Connections","IBM Connections"],["AppSpokes QuickConnect","IBM Connections"]],
+"Identity and SSO":[["AD SSO Authenticator (Kerberos)","Atlassian apps"],["SSO SAML2 Authenticator","Atlassian apps"],["Google Apps Authenticator for Confluence","Confluence"],["Google Apps Authenticator for JIRA","JIRA"],["Alfresco SSO Authenticator for Crowd","Crowd"],["OAuth2 Provider for IBM Connections","IBM Connections"]],
+"Collaboration and social":[["Immersive for Atlassian, in Jive","Jive"],["Immersive for Atlassian, in IBM Connections","IBM Connections"],["IBM Sametime in Atlassian apps","Atlassian apps"],["JIRA in IBM Connections","IBM Connections"],["Asana in IBM Connections","IBM Connections"],["Wrike in IBM Connections","IBM Connections"],["WordPress in IBM Connections","IBM Connections"],["Yammer for Confluence","Confluence"],["MindMapIt for Confluence","Confluence"]],
+"Developer tools":[["GitHub in IBM Connections","IBM Connections"],["iRise Simulations for Confluence","Confluence"],["iRise Simulations for JIRA","JIRA"],["Source Code Importer for Stash","Stash"],["Stash Commenter","Stash"],["Doxygen for JIRA","JIRA"],["Doxygen for Confluence","Confluence"]],
+"CRM and support":[["Salesforce to JIRA","JIRA"],["Salesforce in IBM Connections","IBM Connections"],["Zendesk in IBM Connections","IBM Connections"],["UserVoice Helpdesk & Feedback for JIRA","JIRA"],["Parature for Confluence","Confluence"]],
+"Translation":[["SpeakMyLanguage for Confluence","Confluence"],["SpeakMyLanguage for JIRA","JIRA"],["Enterprise Translation Hub","Confluence"]],
+"Analytics and monitoring":[["Mixpanel Engagement Analytics for Confluence","Confluence"],["Google Analytics for Confluence","Confluence"],["New Relic for JIRA, Confluence, Bamboo, Bitbucket","Atlassian apps"]],
+"Enterprise essentials":[["Enterprise Directory & Org Chart","Confluence"],["CFR Part 11 E-Signatures for JIRA","JIRA"],["Sharpview Hi-Res PDF Viewer","Confluence"],["Private Parts for Confluence","Confluence"],["PopView for Confluence","Confluence"],["azList for Confluence","Confluence"]]
+};
+const bars=document.getElementById("bars");
+bars.innerHTML=Object.entries(products).map(([k,v])=>`<div class="bar"><span>${k}</span><div class="t"><i style="width:${v.length/14*100}%"></i></div><b>${v.length}</b></div>`).join("");
+let pcat="All";
+const pchips=document.getElementById("pchips");
+["All",...Object.keys(products)].forEach(c=>{const b=document.createElement("button");b.className="chip"+(c==="All"?" on":"");b.textContent=c;b.onclick=()=>{pcat=c;[...pchips.children].forEach(x=>x.classList.toggle("on",x===b));renderP()};pchips.appendChild(b)});
+function renderP(){const q=document.getElementById("psearch").value.toLowerCase();let h="";
+ for(const [k,v] of Object.entries(products)){ if(pcat!=="All"&&pcat!==k)continue;
+  const m=v.filter(p=>p[0].toLowerCase().includes(q)||p[1].toLowerCase().includes(q)); if(!m.length)continue;
+  h+=`<div class="cat"><h3>${k}<small>${m.length} products</small></h3><div class="plist">${m.map(p=>`<div class="p"><span>${p[0].replace(/&/g,"&amp;")}</span><em>${p[1]}</em></div>`).join("")}</div></div>`}
+ document.getElementById("plist").innerHTML=h||'<p class="sub">No matches.</p>'}
+document.getElementById("psearch").oninput=renderP;renderP();
+
+const c13=[["Appelsiini Finland Oy","Confluence SSO (AD/Kerberos)"],["Amyris","Enterprise-wide Box in Confluence"],["Arcmedia","Confluence SSO (AD/Kerberos)"],["BAE Systems","JIRA SSO (AD/Kerberos)"],["Baruch College","Confluence 2.9 to 3.5 upgrade"],["BitGravity","Trac wiki migration, JIRA SSO"],["Cadence Design Systems","JIRA workflow and plugin development"],["Calypso","100K-issue JIRA upgrade, plugins, enterprise SSO"],["CBS Interactive","JIRA change control workflow and plugin"],["COE Development Bank","Confluence SSO (AD/Kerberos)"],["ConnectHearing","Global Confluence deployment, SSO"],["CourseWare","Confluence SSO (AD/Kerberos)"],["Decypher","Alfresco-to-Crowd connector, directory and org chart"],["DekaBank","Confluence SSO (AD/Kerberos)"],["DKMS","Confluence SSO (AD/Kerberos)"],["Dolby","Atlassian license resales"],["DreamWorks","Confluence and JIRA plugin updates"],["DSS Inc.","Atlassian Suite deployment and mentoring"],["Dynamic Network Systems (DYN)","MindMapIt"],["eBay","JIRA navigational theme for Atlassian Suite"],["Electronic Arts","Confluence customization, JIRA integrations"],["Equinox","Large Zendesk deployment"],["Exclaim (now Snap MyLife)","SQL DB to JIRA automation"],["FHI 360","Multi-domain Confluence SSO"],["Financial Engines","MediaWiki to MindTouch migration"],["Government of South Australia","Space and page templates, plugin"],["Harmonic","Multi-system migration to JIRA"],["HealthEdge","VersionOne and Bugzilla to JIRA migration"],["Helix Commerce","Kerberos SSO with Confluence"],["Hoffmann-La Roche","110K-user Confluence upgrade"],["Horizon Foundation","New Confluence install"],["IfByPhone","JIRA Studio setup and mentoring"],["Intelligent Buildings","Crowd DB merge, Google Docs with Confluence"],["Intuit","FrameMaker to MindTouch migration"],["iRise","iRise Simulations for Confluence and JIRA"],["Ithaka","Confluence and JIRA upgrades, mentoring"],["Jive Software","JIRA in Jive integration"],["kCura","Confluence SSO (AD/Kerberos)"],["Kwik Trip","Atlassian mentoring and troubleshooting"],["Life Technologies","Jive, Confluence and Spigit development support"],["Man Investments","Confluence SSO (AD/Kerberos)"],["Mevion Medical Systems","CFR Part 11 e-signatures plugin, JIRA hosting"],["Mission AU","JIRA mentoring, Confluence SSO"],["Netflix","Intranet migration to Confluence, plugin development"],["Netkom","Enterprise Directory and Org Chart deployment"],["Oracle","SSO and maintenance support for large wikis"],["Pinger","Integrated Atlassian Suite deployment"],["Pocket Gems","Google Apps SSO with Confluence"],["PwC Germany","Confluence SSO, Google Analytics deployment"],["ReachLocal","Custom JIRA remote-create plugin"],["RedPrairie","Multi-system SSO architecture design"],["Refinery29","JIRA and GreenHopper mentoring"],["RMS","JIRA plugin development mentoring"],["RWE","Confluence SSO (AD/Kerberos)"],["Seagate","Enterprise-wide Google Docs in Confluence and JIRA"],["The National Archives (UK)","Kerberos SSO with Confluence"],["University of New South Wales (UNSW)","JIRA deployment and mentoring"],["USAC","JIRA configuration, workflow and agile mentoring"],["UserVoice","UserVoice to JIRA integration"],["Veeva Systems","Trac/SVN to JIRA/SVN OnDemand migration"],["ViaWest","Integrated Atlassian Suite installation"],["Verisk Analytics","Managed hosting network, Atlassian Suite"],["Violin Memory","Direct managed hosting, JIRA/GreenHopper/Crowd"]];
+const c17=["Fujikon","Peak Games","Medtronic","HubSpot","Horiba","Delphix","Coca-Cola","AT&T","IBM","FNC","Gaikai","CA Technologies","Merge Healthcare","Neiman Marcus","Kixeye","Amgen","Dräger","Pinterest","British Columbia","Hollard","Medidata","IBA","Riot Games","Vanderlande Industries","King","DePuy Synthes","TRUSTe","Acquia","Rovio","Salesforce"];
+const customers=[...c13.map(c=>({n:c[0],w:c[1],y:"2013"})),...c17.map(n=>({n,w:"Listed on 2017 customers page",y:"2017"}))];
+let cyear="All";const cchips=document.getElementById("cchips");
+["All","2013","2017"].forEach(c=>{const b=document.createElement("button");b.className="chip"+(c==="All"?" on":"");b.textContent=c==="All"?"All customers":c+" list";b.onclick=()=>{cyear=c;[...cchips.children].forEach(x=>x.classList.toggle("on",x===b));renderC()};cchips.appendChild(b)});
+function renderC(){const q=document.getElementById("csearch").value.toLowerCase();
+ const m=customers.filter(c=>(cyear==="All"||c.y===cyear)&&(c.n.toLowerCase().includes(q)||c.w.toLowerCase().includes(q)));
+ document.getElementById("clist").innerHTML=m.map(c=>`<div class="c"><b>${c.n.replace(/&/g,"&amp;")}</b><span>${c.w}</span></div>`).join("")||'<p class="sub">No matches.</p>'}
+document.getElementById("csearch").oninput=renderC;renderC();
+
+const pill=a=>a.map(x=>`<span class="pill">${x}</span>`).join("");
+document.getElementById("p13").innerHTML=pill(["Atlassian","IBM (Sametime, Connections)","Jive Software","Lingotek","SugarCRM","Box","Alfresco","Google","UserVoice","iRise"]);
+document.getElementById("p16").innerHTML=pill(["IBM","Box","Dropbox","Google","Microsoft","Salesforce","Asana","Zendesk","GitHub","Atlassian","Lingotek","New Relic","UserVoice","Alfresco","Egnyte","WordPress"]);
+</script>
+</body>
+</html>
